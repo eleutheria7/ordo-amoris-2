@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -77,6 +76,34 @@ export default function Banner() {
             >
               23 de Janeiro de 2027
             </p>
+
+            {/* BOTÃO DE INSCRIÇÃO - SOMENTE MOBILE */}
+            <a
+              href="LINK_DA_INSCRICAO"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                lg:hidden
+                mt-4
+                inline-flex
+                items-center
+                justify-center
+                px-7 py-3
+                bg-white
+                text-[#252525]
+                font-bold
+                text-xs sm:text-sm
+                tracking-wider
+                rounded-full
+                shadow-lg
+                hover:bg-gray-200
+                transition-all
+                duration-300
+                active:scale-95
+              "
+            >
+              FAZER MINHA INSCRIÇÃO
+            </a>
           </div>
         </div>
 
