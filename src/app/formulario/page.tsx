@@ -124,7 +124,7 @@ export default function FormularioPage() {
 
     const age = calculateAge(new Date(value));
 
-    setAgeError(age < 14 ? "Idade mínima: 14 anos." : "");
+    setAgeError(age < 12 ? "Idade mínima: 12 anos." : "");
   };
 
   /* ================= CEP ================= */
