@@ -96,15 +96,6 @@ export default function Header() {
 
               <li>
                 <a
-                  href="#depoimentos"
-                  className="hover:text-black transition"
-                >
-                  Testemunhos
-                </a>
-              </li>
-
-              <li>
-                <a
                   href="#fotos"
                   className="hover:text-black transition"
                 >
@@ -179,16 +170,6 @@ export default function Header() {
                   onClick={() => setMenuOpen(false)}
                 >
                   Sobre
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="#depoimentos"
-                  className="block hover:text-black transition"
-                  onClick={() => setMenuOpen(false)}
-                >
-                  Testemunhos
                 </a>
               </li>
 
