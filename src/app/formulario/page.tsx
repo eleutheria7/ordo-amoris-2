@@ -332,7 +332,7 @@ export default function FormularioPage() {
           </p>
 
           <p>
-            <strong>Valor:</strong> R$ 65,00 (cinquenta reais) - inclui transporte e alimentação.
+            <strong>Valor:</strong> R$ 65,00 (sessenta e cinco reais) - inclui transporte e alimentação.
           </p>
 
         </div>
