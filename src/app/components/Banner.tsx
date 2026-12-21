@@ -79,7 +79,7 @@ export default function Banner() {
 
             {/* BOTÃO DE INSCRIÇÃO - SOMENTE MOBILE */}
             <a
-              href="LINK_DA_INSCRICAO"
+              href="/formulario"
               target="_blank"
               rel="noopener noreferrer"
               className="
